@@ -1,0 +1,23 @@
+{
+  "name": "tdigi-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify.mjs",
+    "strings": "bun scripts/strings.ts",
+    "og": "node scripts/og.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "wrangler": "^4"
+  }
+}
